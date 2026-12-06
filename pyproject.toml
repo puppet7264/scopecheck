@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scopecheck"
+version = "0.1.0"
+description = "Local, scope-first static security checks for source repositories"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ScopeCheck contributors"}]
+
+[project.scripts]
+scopecheck = "scopecheck.cli:main"
+
+[tool.setuptools]
+packages = ["scopecheck"]
